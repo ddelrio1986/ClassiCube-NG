@@ -1,12 +1,5 @@
-name: Build latest (Windows ARM32/64)
-
 on:
-  push:
-  workflow_dispatch:
-
-concurrency:
-  group: ${{ github.ref }}-windows-arm
-  cancel-in-progress: true
+  workflow_call:
 
 jobs:
 #============================================

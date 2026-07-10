@@ -1,12 +1,5 @@
-name: Build latest (Windows)
-
 on:
-  push:
-  workflow_dispatch:
-
-concurrency:
-  group: ${{ github.ref }}-windows
-  cancel-in-progress: true
+  workflow_call:
 
 jobs:
 #============================================
